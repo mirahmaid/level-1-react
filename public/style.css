@@ -51,7 +51,12 @@ h1 {
   box-shadow: 0 0 5px rgb(21, 2, 79);
   border-radius: 5px;
 }
-
+.main-link.active
+{
+    background-color: rgb(21, 2, 79);
+  box-shadow: 0 0 5px rgb(21, 2, 79);
+  border-radius: 5px;
+}
 /* ================= HERO SECTION ================= */
 .hero-section {
   min-height: calc(100vh - 160px);
@@ -109,7 +114,16 @@ h1 {
 .hero-btn {
   font-family: "Poppins", sans-serif;
 }
-
+.page-content{
+  min-height: calc(100vh - 135px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-weight: 500;
+  background-color: antiquewhite;
+  font-size: 40px;
+}
 /* ================= FOOTER ================= */
 footer {
   background-color: #19a8e3;
