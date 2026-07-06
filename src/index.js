@@ -6,6 +6,7 @@ import Home from "./pages/Home"
 import Basic from './pages/Basic';
 import Frameworks from './pages/Frameworks';
 import Tips from './pages/Tips';
+import * as serviceWorkerRegistration from './serviceWorkerRegistration';
 
 const router = createBrowserRouter([
   {
@@ -33,4 +34,5 @@ root.render(
   <RouterProvider router={router} />
   </React.StrictMode>
 );
+serviceWorkerRegistration.register();
 
